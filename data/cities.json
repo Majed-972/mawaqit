@@ -1,0 +1,18 @@
+[
+  { "city": "Jerusalem", "country": "Palestine" },
+  { "city": "Gaza City", "country": "Palestine" },
+  { "city": "Ramallah", "country": "Palestine" },
+  { "city": "Bethlehem", "country": "Palestine" },
+  { "city": "Jericho", "country": "Palestine" },
+  { "city": "Nablus", "country": "Palestine" },
+  { "city": "Jenin", "country": "Palestine" },
+  { "city": "Tulkarm", "country": "Palestine" },
+  { "city": "Qalqilya", "country": "Palestine" },
+  { "city": "Hebron", "country": "Palestine" },
+  { "city": "Rafah", "country": "Palestine" },
+  { "city": "Khan Yunis", "country": "Palestine" },
+  { "city": "Deir al-Balah", "country": "Palestine" },
+  { "city": "Salfit", "country": "Palestine" },
+  { "city": "Kalanswa", "country": "Palestine" },
+  { "city": "Beit Sahour", "country": "Palestine" }
+]

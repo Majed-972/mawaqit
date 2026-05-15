@@ -1,0 +1,8 @@
+{
+  "appName": "Mawaqit",
+  "version": "1.0.0",
+  "developer": "ماجد طرده ، محيي جابري ، أحمد سالم جياوي",
+  "course": "Mobile Devices Programming (1)",
+  "year": "2026",
+  "dataSource": "Prayer times provided by Aladhan.com free API. Weekly screen data is loaded from a local JSON file."
+}
